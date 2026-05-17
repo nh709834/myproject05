@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>IronForge Gym</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  html { scroll-behavior: smooth; }
+
+  /* simple smooth animation (lightweight, no library) */
+  .fade {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.8s ease forwards;
+  }
+
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+</head>
+
+<body class="bg-black text-white">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 w-full bg-black/60 backdrop-blur border-b border-white/10 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-xl font-bold text-red-500">IronForge</h1>
+
+    <nav class="hidden md:flex gap-6 text-gray-300 text-sm">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#trainers">Trainers</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+
+    <a href="#pricing" class="bg-red-600 px-4 py-2 rounded-lg text-sm">
+      Join Now
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center text-center relative">
+
+  <img 
+    src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=60"
+    loading="eager"
+    class="absolute w-full h-full object-cover opacity-40"
+  />
+
+  <div class="relative z-10 max-w-xl px-4 fade">
+    <h1 class="text-5xl md:text-6xl font-bold">
+      Build Your <span class="text-red-500">Best Body</span>
+    </h1>
+
+    <p class="text-gray-300 mt-4">
+      Modern gym training with expert coaches
+    </p>
+
+    <a href="#pricing" class="mt-6 inline-block bg-red-600 px-6 py-3 rounded-lg">
+      Start Now
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+
+  <div class="fade">
+    <h2 class="text-3xl font-bold mb-4">Why Choose Us?</h2>
+    <p class="text-gray-400">
+      We help you build strength, endurance, and confidence with structured training programs.
+    </p>
+
+    <ul class="mt-4 text-gray-300 space-y-2">
+      <li>✔ Certified Trainers</li>
+      <li>✔ Modern Equipment</li>
+      <li>✔ Flexible Training Plans</li>
+    </ul>
+  </div>
+
+  <img 
+    src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=800&q=60"
+    loading="lazy"
+    class="rounded-xl"
+  />
+
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="py-20 bg-white/5">
+
+<div class="max-w-6xl mx-auto px-4 fade">
+
+<h2 class="text-3xl font-bold mb-10">Programs</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+  <div class="bg-black border border-white/10 rounded-xl overflow-hidden">
+    <img loading="lazy"
+      src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=60"
+      class="h-40 w-full object-cover"
+    />
+    <div class="p-4 text-red-500 font-bold">Strength Training</div>
+  </div>
+
+  <div class="bg-black border border-white/10 rounded-xl overflow-hidden">
+    <img loading="lazy"
+      src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=60"
+      class="h-40 w-full object-cover"
+    />
+    <div class="p-4 text-red-500 font-bold">Cardio Burn</div>
+  </div>
+
+  <div class="bg-black border border-white/10 rounded-xl overflow-hidden">
+    <img loading="lazy"
+      src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=600&q=60"
+      class="h-40 w-full object-cover"
+    />
+    <div class="p-4 text-red-500 font-bold">Bodybuilding</div>
+  </div>
+
+</div>
+
+</div>
+</section>
+
+<!-- TRAINERS (FIXED IMAGE + CLEAN) -->
+<section id="trainers" class="py-20 max-w-6xl mx-auto px-4">
+
+<h2 class="text-3xl font-bold mb-10 text-center fade">Our Trainers</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+  <div class="bg-white/5 border border-white/10 rounded-xl overflow-hidden">
+    <div class="h-72 overflow-hidden">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=60"
+        class="w-full h-full object-cover"
+      />
+    </div>
+    <div class="p-4 text-center">
+      <h3 class="font-bold">Coach Alex</h3>
+      <p class="text-gray-400 text-sm">Strength Specialist</p>
+    </div>
+  </div>
+
+  <div class="bg-white/5 border border-white/10 rounded-xl overflow-hidden">
+    <div class="h-72 overflow-hidden">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=60"
+        class="w-full h-full object-cover"
+      />
+    </div>
+    <div class="p-4 text-center">
+      <h3 class="font-bold">Coach Mike</h3>
+      <p class="text-gray-400 text-sm">Body Transformation</p>
+    </div>
+  </div>
+
+  <div class="bg-white/5 border border-white/10 rounded-xl overflow-hidden">
+    <div class="h-72 overflow-hidden">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=60"
+        class="w-full h-full object-cover"
+      />
+    </div>
+    <div class="p-4 text-center">
+      <h3 class="font-bold">Coach John</h3>
+      <p class="text-gray-400 text-sm">Cardio Expert</p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="py-20 bg-white/5 text-center">
+
+<h2 class="text-3xl font-bold mb-10 fade">Pricing Plans</h2>
+
+<div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto px-4">
+
+  <div class="border border-white/10 p-6 rounded-xl">Basic $20</div>
+
+  <div class="border border-red-500 p-6 rounded-xl bg-red-600/10">
+    Pro $40
+  </div>
+
+  <div class="border border-white/10 p-6 rounded-xl">Elite $70</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="py-10 text-center text-gray-500 border-t border-white/10">
+© 2026 IronForge Gym
+</footer>
+
+</body>
+</html>
